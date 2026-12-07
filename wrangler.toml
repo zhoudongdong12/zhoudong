@@ -1,0 +1,7 @@
+name = "zhoudong"
+compatibility_date = "2025-11-04"
+pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "04c542c9130c458489fbc71e510ca63a"
